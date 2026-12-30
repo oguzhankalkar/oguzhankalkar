@@ -2,10 +2,10 @@
 
 I live in Berlin and work in event operations. I studied software engineering and then IT management. Before Berlin I was at Huawei Petal Ads in Istanbul, doing project coordination and L2 support.
 
-These days I do small research and data projects, built with Claude:
+These days I do small research projects, built with Claude:
 
-- [Why did my price change?](https://github.com/oguzhankalkar/why-did-my-price-change) A shop raised a price and sales halved. The whole drop was one customer.
 - [Before the doors](https://github.com/oguzhankalkar/before-the-doors) What 20 Berlin music venues tell you before you buy a ticket.
+- [Und wenn was passiert?](https://github.com/oguzhankalkar/und-wenn-was-passiert) What queer places in Berlin tell guests about safety, and who picks up the phone at night.
 
 he/him. I love birds and have one.
 
