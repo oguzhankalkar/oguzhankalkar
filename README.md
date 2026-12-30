@@ -4,7 +4,7 @@ I live in Berlin and work in event operations. I studied software engineering an
 
 These days I do small research and data projects, built with Claude:
 
-- [Why did my price change?](https://github.com/oguzhankalkar/why-did-my-price-change) A shop raised a price and sales halved. It wasn't the price.
+- [Why did my price change?](https://github.com/oguzhankalkar/why-did-my-price-change) A shop raised a price and sales halved. The whole drop was one customer.
 - [Before the doors](https://github.com/oguzhankalkar/before-the-doors) What 20 Berlin music venues tell you before you buy a ticket.
 
 he/him. I love birds and have one.
