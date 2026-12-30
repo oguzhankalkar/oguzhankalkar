@@ -1,22 +1,22 @@
-# Hi there 👋 I am Oguzhan
+# Hi, I'm Ogi
 
-## 💫 About Me:
+I live in Berlin and work in event operations. I studied software engineering and then IT management. Before Berlin I was at Huawei Petal Ads in Istanbul, doing project coordination and L2 support.
 
-- 🔭 I'm currently working on Android and React & React Native projects.
-- 🌱 I’m currently learning React.js
-- 💬 Ask me about Kotlin, Java, Android
-- 📫 How to reach me: oguzklkr@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I love birds and in fact have one!
+These days I do small research and data projects, built with Claude:
 
+- [Why did my price change?](https://github.com/oguzhankalkar/why-did-my-price-change) A shop raised a price and sales halved. It wasn't the price.
+- [Before the doors](https://github.com/oguzhankalkar/before-the-doors) What 20 Berlin music venues tell you before you buy a ticket.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oguzhankalkar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/oguzhan-kalkar-0529a015a/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@oguzhankalkar) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/chicolynn) 
+he/him. I love birds and have one.
+
+## Find me
+
+[![Notion](https://img.shields.io/badge/Notion_portfolio-000000?logo=notion&logoColor=white)](https://app.notion.com/p/9cdb1b3c67394e0e97ab0b5ff47d8c4f) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5)](https://www.linkedin.com/in/oguzhan-kalkar/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@oguzhankalkar)
+
+oguzklkr@gmail.com
 
 ## Tech stack
 
 **Use now:** SQL, Python (pandas), Excel, Jira, Notion, Figma, Claude
 
 **Have worked with:** Java, Kotlin, Android, JavaScript, React, MongoDB, Selenium, VBA
-
-My [portfolio is on Notion](https://app.notion.com/p/9cdb1b3c67394e0e97ab0b5ff47d8c4f).
