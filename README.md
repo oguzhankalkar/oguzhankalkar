@@ -13,7 +13,7 @@ he/him. I love birds and have one.
 
 [![Notion](https://img.shields.io/badge/Notion_portfolio-000000?logo=notion&logoColor=white)](https://app.notion.com/p/9cdb1b3c67394e0e97ab0b5ff47d8c4f) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5)](https://www.linkedin.com/in/oguzhan-kalkar/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@oguzhankalkar)
 
-oguzklkr@gmail.com
+kalkaroguzhan@gmail.com
 
 ## Tech stack
 
